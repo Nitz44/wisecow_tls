@@ -17,7 +17,7 @@ handleRequest() {
         mod=`fortune`
 
 cat <<EOF > $RSPFILE
-HTTP/1.1 200     
+HTTP/1.1 200
 <pre>`cowsay $mod`</pre>
 EOF
 }
@@ -34,7 +34,6 @@ prerequisites() {
 main() {
         prerequisites
         echo "Wisdom served on port=$SRVPORT..."
-
         while [ 1 ]; do
                 cat $RSPFILE | nc -lN $SRVPORT | handleRequest
                 sleep 0.01
@@ -42,4 +41,3 @@ main() {
 }
 
 main
-
