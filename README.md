@@ -9,7 +9,7 @@
 2. Point the browser to server port (default 4499)
 
 ## What to expect?
-Head
+HEAD
 ![wisecow](https://github.com/nyrahul/wisecow/assets/9133227/8d6bfde3-4a5a-480e-8d55-3fef60300d98)
 
 # Problem Statement
@@ -29,7 +29,7 @@ Deploy the wisecow application as a k8s app.
 
 
 # Problem Statement
-Deploy the wisecow application as a k8s app and c
+Deploy the wisecow application as a k8s app
 
 ## Requirement
 1. Create Dockerfile for the image and corresponding k8s manifest to deploy in k8s env. The wisecow service should be exposed as k8s service.
@@ -37,8 +37,11 @@ Deploy the wisecow application as a k8s app and c
 3. [Challenge goal]: Enable secure TLS communication for the wisecow app.
 
 ## Expected Artifacts
-1. Github repo containing the app with corresponding dockerfile, k8s manifest
+1. Github repo containing the app with corresponding dockerfile, k8s manifest, any other artifacts needed.
 2. Github repo with corresponding github action.
+HEAD
 
 
  bfbd521 (Update README.md)
+
+ 5c511c9 (Update README.md)
